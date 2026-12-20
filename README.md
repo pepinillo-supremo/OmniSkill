@@ -4,6 +4,10 @@ OmniSkill is a portable, open-source agent skill for planning and producing cohe
 
 The skill is made of plain Markdown: its core workflow does not depend on one model provider, asset editor, game engine, or paid service. A host that supports multiple agents can delegate specialist tasks; a host without delegation can run the same roles sequentially. The platform adapters document the differences instead of promising features a host may not have.
 
+## Production modes
+
+**Direct Mode is the default:** OmniSkill makes sensible creative and technical assumptions, briefly notes important ones, and starts producing without requiring brief approval or a questionnaire. Choose **Guided Mode** for a few optional creative questions, or **Professional Mode** for a structured brief, specifications, milestones, and review of major decisions. Switch modes any time. Creative Autonomy keeps routine choices and specialist coordination moving; the Director asks only when a missing answer would fundamentally change the result or make work impossible. Tool availability and completed work are always reported honestly.
+
 ## What it helps produce
 
 - A scoped project brief, art direction, asset list, and production plan.
@@ -37,23 +41,27 @@ The portable source of truth is `SKILL.md` plus the adjacent `agents/`, `referen
 ## Using OmniSkill
 
 1. Install or provide the repository files to your agent, then invoke OmniSkill or ask the agent to follow `SKILL.md`.
-2. Describe the game and intended deliverables. The Director asks only for essential missing decisions, such as target engine, canvas or tile size, art style, output format, and constraints.
-3. Review the project brief and asset plan before large-scale production. The Director records assumptions and obtains approval where a choice materially changes scope.
-4. Specialists produce real deliverables when capable tools are available; otherwise they provide reproducible source files, scripts, structured specifications, or clearly labeled plans.
-5. The QA Tester checks every requested item and reports verified, unverified, and blocked work separately.
+2. Describe the game and intended deliverables. In Direct Mode, the Director chooses sensible defaults and starts work; say “Guided Mode” to answer a few optional questions or “Professional Mode” for a structured production brief.
+3. Specialists produce real deliverables when capable tools are available; otherwise they provide reproducible source files, scripts, structured specifications, or clearly labeled plans.
+4. The QA Tester checks every requested item and reports verified, unverified, and blocked work separately.
 
 For example:
 
-> Use OmniSkill to plan and produce a small 16-bit-style top-down forest demo for a 320×180 game canvas. Use 16×16 tiles, a limited shared palette, and a permissive engine-independent PNG workflow. Start with a brief and asset list; ask me before making consequential assumptions.
+> Create a small 16-bit-style top-down forest game demo with a knight, a forest tile set, and a simple HUD. Use your judgment for missing details and begin producing; keep the assets engine-independent.
+
+> **Guided:** Help me design a cozy pixel-art farming game. Ask me a few optional questions, and use your judgment for anything I skip.
+
+> **Professional:** Plan a production-ready pixel-art game asset set. Create a structured brief, technical specs, milestones, and acceptance criteria; involve me only in major decisions.
 
 ## Working principles
 
 - Work in small, reviewable steps and keep the user informed at decision points.
 - Treat 8-bit and 16-bit as art-direction targets, not a guarantee of historical hardware constraints.
 - Prefer modular, reusable assets and consistent naming, palettes, scale, and pivot conventions.
-- Write deliverables into the user-approved project location; do not overwrite existing work without approval.
+- Write deliverables into the requested or otherwise safe project location; do not overwrite existing work without authorization.
 - Verify available tools before relying on them. If a tool is absent, use a suitable code-based workflow or report the limitation.
 - Be explicit about file existence, formats, and checks actually performed.
+- See [production modes and Creative Autonomy](references/production-modes.md) and [behavior scenarios](tests/creative-autonomy.md).
 
 ## Contributing
 

@@ -9,11 +9,11 @@ If the active Gemini CLI environment can read project files:
 1. Keep the complete OmniSkill repository in the workspace or a stable location the session can read, preserving `SKILL.md`, `agents/`, `references/`, and `templates/`.
 2. Explicitly instruct Gemini to read and follow `SKILL.md` and the relevant neighboring files. If the host uses a project context file such as `GEMINI.md`, add a short pointer to the installed OmniSkill path rather than duplicating the full skill.
 3. Confirm that the current CLI supports the requested file writes, tools, and any extension mechanism before relying on them.
-4. Set an approved output directory and avoid overwriting existing project work.
+4. Use the requested output directory or a safe, non-destructive default; avoid overwriting existing project work.
 
 Example:
 
-> Read `path/to/OmniSkill/SKILL.md` and its relevant references. Follow its workflow to plan a 16-bit-style UI and sprite set. First create a brief in `game-art/`; ask before producing or replacing assets.
+> Read `path/to/OmniSkill/SKILL.md` and its relevant references. Follow Direct Mode to start creating a 16-bit-style UI and sprite set in `game-art/`, choosing sensible defaults. Do not overwrite existing files.
 
 ## Gemini web or a host without workspace access
 

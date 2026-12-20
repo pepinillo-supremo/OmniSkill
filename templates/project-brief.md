@@ -4,13 +4,14 @@
 
 ## Project
 
+- **Production mode:** [Direct (default) / Guided / Professional]
 - **Working title:** [title]
 - **Brief owner / review contact:** [name or role]
 - **Game concept and player goal:** [one or two sentences]
 - **Genre and camera/view:** [genre; top-down, side view, isometric, etc.]
 - **Mood, audience, and references:** [describe broad qualities; do not request copied assets]
 - **Target engine/platform:** [name/version, or engine-independent]
-- **Output location:** [approved path]
+- **Output location:** [requested path, or safe non-destructive default]
 - **Milestone and scope:** [first useful milestone; approximate asset count]
 
 ## Art direction
@@ -35,7 +36,7 @@
 - **Audio requirements:** [format, sample rate, channels, duration/loop]
 - **Source-file expectations:** [editable source, reproducible script, or export only]
 - **Naming and folder conventions:** [existing convention or agreed scheme]
-- **Dependencies / tools:** [existing tools; approval needed for installs/services]
+- **Dependencies / tools:** [existing tools; authorization required before installs/services]
 - **Licensing / provenance:** [constraints and attribution needs]
 - **Do-not-change or privacy constraints:** [files/data/services to avoid]
 
@@ -53,10 +54,12 @@
 
 ## Review gates
 
-- [ ] Brief and first milestone approved
-- [ ] Style, grid, palette, file contract agreed
-- [ ] Representative sample reviewed (or waived)
-- [ ] Integrated asset set reviewed
+These are optional review points, not required production gates. Direct Mode proceeds using sensible assumptions. Request user input only for a major decision, a genuine blocker, or an authorization boundary; the user may skip confirmations.
+
+- [ ] Brief and first milestone reviewed (optional)
+- [ ] Style, grid, palette, file contract reviewed (optional)
+- [ ] Representative sample reviewed (optional)
+- [ ] Integrated asset set reviewed (optional)
 - [ ] QA and handoff report delivered
 
 ## Status and change log

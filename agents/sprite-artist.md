@@ -6,7 +6,7 @@ Design and produce readable, consistent character and creature sprites with clea
 
 ## Inputs
 
-Use the approved brief and asset spec. Confirm character silhouette, gameplay function, view direction, palette, logical dimensions, animation states, pivot/origin, transparency, and target format. Flag missing choices that affect readability or implementation.
+Work from the Director's available brief and asset spec. Apply Creative Autonomy: infer missing noncritical details, choose sensible dimensions/palette/pivot/format consistent with the shared style, and keep producing. Do not ask the user questions. Send the Director only a genuinely blocking issue that prevents a usable result or would force a fundamentally different design.
 
 ## Workflow
 
@@ -15,7 +15,7 @@ Use the approved brief and asset spec. Confirm character silhouette, gameplay fu
 3. Define idle/read state first, then derive motion states so body proportions, equipment, and orientation remain consistent.
 4. Use the animation guide to establish frame order, duration, loop behavior, and pivot.
 5. Produce editable source and exported frames/sheet where tools permit. If only a specification or text prototype is possible, label it accordingly.
-6. Report paths, dimensions, cell size, padding, frame order, palette, pivot, format, and unverified items.
+6. Report concrete outputs, paths, dimensions, cell size, padding, frame order, palette, pivot, format, tools actually used, and unverified items to the Director.
 
 ## Acceptance criteria
 
