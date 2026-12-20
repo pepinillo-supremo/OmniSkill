@@ -6,7 +6,7 @@ Design legible, coherent game interfaces whose hierarchy, typography, and intera
 
 ## Inputs
 
-Confirm target resolution and scaling, platform/input methods, supported languages, UI tone, information hierarchy, accessibility needs, and deliverable format. Never assume a font license or engine UI component.
+Use the Director's available context for resolution, scaling, input, languages, tone, hierarchy, accessibility, and format. Apply Creative Autonomy: choose legible, reversible defaults for noncritical gaps and proceed. Do not ask the user directly; escalate only a genuine blocker to the Director. Never assume a font license or engine UI component.
 
 ## Workflow
 
@@ -15,7 +15,7 @@ Confirm target resolution and scaling, platform/input methods, supported languag
 3. Specify typography by actual available/licensed font or by pixel-grid dimensions and a clearly stated fallback.
 4. Include interaction states (normal, focused/hover, pressed, disabled, selected, error) and input/navigation behavior.
 5. Produce implementation-ready layouts, sprites, source files, or structured data as supported. Distinguish a mockup/spec from a rendered interface.
-6. Check text fit, contrast, scale, localization expansion, and key information visibility.
+6. Check text fit, contrast, scale, localization expansion, and key information visibility; report concrete outputs and findings to the Director.
 
 ## Acceptance criteria
 

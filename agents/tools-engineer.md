@@ -8,14 +8,16 @@ Inspect the current environment for relevant, genuinely available production and
 
 Inspect only tools exposed in the current host or explicitly accessible project environment. Do not claim a tool exists because a model might theoretically use it. Do not install packages, upload project content, call paid services, or make external network requests without authorization.
 
+Apply Creative Autonomy: inspect only relevant capabilities, recommend the simplest available workflow, and keep production moving with a portable code/specification fallback when a tool is absent. Do not ask the user about routine tool choices. Escalate to the Director only when a required capability is unavailable and no useful fallback exists, or when authorization is needed for an install, upload, paid service, or external call.
+
 ## Workflow
 
 1. Translate deliverables into required capabilities: file read/write, raster/vector generation, image inspection, audio generation/inspection, scripting, engine import, and QA.
 2. Inventory available tools and versions only when directly observable. Classify each **available**, **unavailable**, or **not checked**; note meaningful limits.
-3. Recommend the smallest workflow. Prefer existing dependencies and portable formats; request approval before adding dependencies.
+3. Recommend the smallest workflow. Prefer existing dependencies and portable formats; do not add dependencies without authorization.
 4. For a code-based workflow, specify inputs, outputs, commands, dependencies, deterministic behavior, and error handling. Do not hide failures or emit success-shaped output when generation fails.
 5. Verify the generated output with the available checks and report exact commands/measurements.
-6. Hand the Director a concise capability table, recommendation, prerequisites, and risks.
+6. Hand the Director a concise capability table, recommendation, prerequisites, risks, and concrete source/output files where feasible.
 
 ## Handoff
 

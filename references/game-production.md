@@ -2,10 +2,10 @@
 
 ## Small, reviewable stages
 
-1. **Discover:** clarify game concept, view, art direction, constraints, scope, deliverables, and output location.
-2. **Brief:** record requirements, open decisions, assumptions, reference vocabulary, and a first milestone.
-3. **Contract:** agree scale/grid, palette, naming, pivots, source/export policy, formats, and acceptance criteria.
-4. **Prototype:** create one representative asset or low-cost sample and obtain review where appropriate.
+1. **Discover:** infer game concept, view, art direction, constraints, scope, deliverables, and output location from context; ask only about genuine blockers or product-defining ambiguity.
+2. **Brief:** record requirements, open decisions, assumptions, reference vocabulary, and a useful first milestone. A brief is a coordination aid, not a prerequisite to production.
+3. **Contract:** choose a coherent scale/grid, palette, naming, pivots, source/export policy, formats, and acceptance criteria; seek user input only for major consequential decisions.
+4. **Prototype:** create one representative asset or low-cost sample. Offer review where useful, but do not make review a gate unless requested or needed to avoid costly rework.
 5. **Produce:** work in dependency order; delegate independent tasks only after shared decisions are stable.
 6. **Integrate:** assemble source and exports, verify consistency, document intended engine handoff.
 7. **QA and hand off:** report actual files, measured checks, limitations, and next steps.
@@ -36,8 +36,8 @@ Do not promise a source format that the available tools cannot create. Keep brie
 
 ## Licensing and references
 
-Ask about source/provenance requirements. Do not copy a commercial game's sprites, logos, music, or distinctive character designs. Use references for broad direction and describe the intended qualities. Record licenses or attribution for third-party fonts, samples, tools, or source assets when applicable. Do not claim all generated output is automatically exclusive or rights-cleared.
+Use clear source/provenance notes by default and ask only when the user's licensing or attribution requirements materially affect the deliverable. Do not copy a commercial game's sprites, logos, music, or distinctive character designs. Use references for broad direction and describe the intended qualities. Record licenses or attribution for third-party fonts, samples, tools, or source assets when applicable. Do not claim all generated output is automatically exclusive or rights-cleared.
 
 ## Review and handoff
 
-Review visual choices at native scale and intended presentation scale. Use explicit gates for brief, style/technical contract, sample, integration, and QA. Handoff a file inventory with format and dimensions/duration, source/export relationships, reproducible commands where applicable, test evidence, unverified items, and blockers.
+Review visual choices at native scale and intended presentation scale. Brief, style/technical contract, sample, integration, and QA are production stages, not mandatory user-approval gates. Specialists coordinate internally; ask for user input only on a major decision, genuine blocker, explicit review request, or required authorization. Handoff a file inventory with format and dimensions/duration, source/export relationships, reproducible commands where applicable, test evidence, unverified items, and blockers.

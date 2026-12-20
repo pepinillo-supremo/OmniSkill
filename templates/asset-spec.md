@@ -14,7 +14,7 @@
 
 ## Art/audio direction
 
-- **Style/palette:** [approved reference and palette]
+- **Style/palette:** [established reference and palette; use a coherent default if unset]
 - **View/projection/light direction:** [as applicable]
 - **Silhouette, value, and contrast requirements:** [specific]
 - **Composition/state/direction:** [what must be shown]

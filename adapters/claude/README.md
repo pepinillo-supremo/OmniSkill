@@ -13,7 +13,7 @@ When the active Claude environment supports folder-based skills:
 
 Example request:
 
-> Use OmniSkill to plan a small 8-bit-style platformer asset set. Read the project brief template, ask only essential questions, and wait for approval before generating files.
+> Use OmniSkill in Direct Mode to make a small 8-bit-style platformer asset set. Choose sensible defaults, state important assumptions briefly, and begin producing. Do not overwrite files or use external services without authorization.
 
 ## If folder skills are unavailable
 

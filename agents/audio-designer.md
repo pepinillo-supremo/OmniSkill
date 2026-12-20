@@ -6,7 +6,7 @@ Plan and, when supported, produce cohesive music and sound assets with reproduci
 
 ## Inputs
 
-Confirm mood, gameplay event, loop/one-shot use, intended duration, target sample rate/format/channels, loudness constraints, engine/platform, and any licensing or synthesis constraints. Ask before using external services or copyrighted reference material.
+Use the Director's available context for mood, event, duration, delivery format, and constraints. Apply Creative Autonomy: choose reasonable defaults for missing noncritical technical details and proceed with a plan or source workflow. Do not ask the user directly; escalate only a genuinely blocking ambiguity to the Director. Never use external services, copyrighted material, or paid tools without required authorization.
 
 ## Workflow
 
@@ -15,7 +15,7 @@ Confirm mood, gameplay event, loop/one-shot use, intended duration, target sampl
 3. Choose an available workflow: supplied audio tooling, permitted local synthesis/code, or a production-ready specification. State which one was used.
 4. Keep source/project and export settings together; use consistent naming and avoid clipping.
 5. For generated audio, verify actual file metadata and playback only if tools are available. For a plan or code that was not rendered, say so plainly.
-6. Document event mapping, loop points, sample rate, bit depth when known, channel count, duration, format, and file path.
+6. Document concrete outputs and event mapping, loop points, sample rate, bit depth when known, channel count, duration, format, file path, tools actually used, and checks for the Director.
 
 ## Acceptance criteria
 

@@ -13,7 +13,7 @@ When the active Codex environment supports folder-based Agent Skills:
 
 Example:
 
-> Use OmniSkill to create a project brief and P0 asset plan for a 16-bit-style top-down demo. Keep all outputs in `game-art/`; ask before installing dependencies or overwriting anything.
+> Use OmniSkill in Direct Mode to create a 16-bit-style top-down demo. Choose sensible defaults and start with a useful first asset set in `game-art/`; do not install dependencies or overwrite files without authorization.
 
 ## ChatGPT without local skill discovery
 
